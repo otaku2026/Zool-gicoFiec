@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Cat&aacute;logo educativo de especies nativas de Panam&aacute; con informaci&oacute;n de h&aacute;bitat, alimentaci&oacute;n y conservaci&oacute;n." name="description"/>
+  <meta content="#173b31" name="theme-color"/>
+  <title>
+   Especies | Zool&oacute;gico FIEC
+  </title>
+  <link href="assets/css/styles.css" rel="stylesheet"/>
+  <script defer="" src="assets/js/main.js">
+  </script>
+ </head>
+ <body>
+  <!-- Navegación principal -->
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      ZF
+     </span>
+     <span>
+      Zool&oacute;gico FIEC
+      <small>
+       FAUNA &middot; EDUCACI&Oacute;N &middot; CONSERVACI&Oacute;N
+      </small>
+     </span>
+    </a>
+    <button aria-expanded="false" aria-label="Abrir men&uacute;" class="menu-toggle">
+     ☰
+    </button>
+    <nav aria-label="Navegaci&oacute;n principal" class="nav">
+     <a href="index.html">
+      Inicio
+     </a>
+     <a href="nosotros.html">
+      Nosotros
+     </a>
+     <a class="active" href="especies.html">
+      Especies
+     </a>
+     <a href="experiencias.html">
+      Experiencias
+     </a>
+     <a class="nav-button" href="contacto.html">
+      Contacto &nearrow;
+     </a>
+    </nav>
+   </div>
+  </header>
+  <!-- Contenido principal -->
+  <main>
+   <section class="page-hero">
+    <div class="container">
+     <p class="eyebrow gold">
+      CAT&Aacute;LOGO EDUCATIVO
+     </p>
+     <h1>
+      Fauna de
+      <em>
+       Panam&aacute;.
+      </em>
+     </h1>
+     <p>
+      Una selecci&oacute;n de especies nativas para conocer la diversidad de nuestros bosques, r&iacute;os y ecosistemas.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <!-- Buscador, filtros y fichas de especies -->
+     <div class="species-toolbar">
+      <div class="filters">
+       <button class="filter active" data-filter="todos">
+        Todas
+       </button>
+       <button class="filter" data-filter="ave">
+        Aves
+       </button>
+       <button class="filter" data-filter="mam&iacute;fero">
+        Mam&iacute;feros
+       </button>
+       <button class="filter" data-filter="reptil">
+        Reptiles
+       </button>
+       <button class="filter" data-filter="anfibio">
+        Anfibios
+       </button>
+      </div>
+      <input aria-label="Buscar especie" class="search" id="species-search" placeholder="Buscar especie..." type="search"/>
+     </div>
+     <div class="species-grid">
+      <article class="card species-card" data-category="ave" data-search="&aacute;guila harp&iacute;a harpia harpyja">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de &Aacute;guila harp&iacute;a" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Harpia%20harpyja%20-%20Harpy%20Eagle.%20%2841760126880%29.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         AVE
+        </span>
+        <h3>
+         &Aacute;guila harp&iacute;a
+        </h3>
+        <p>
+         <i>
+          Harpia harpyja
+         </i>
+        </p>
+        <p>
+         Ave rapaz emblem&aacute;tica de los bosques tropicales. Es una depredadora importante y necesita grandes extensiones de bosque para sobrevivir.
+        </p>
+        <button aria-controls="detalle-aguila-harpia" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-aguila-harpia">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de &Aacute;guila harp&iacute;a" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Harpia%20harpyja%20-%20Harpy%20Eagle.%20%2841760126880%29.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; AVE
+         </p>
+         <h4>
+          &Aacute;guila harp&iacute;a
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Harpia harpyja
+          </i>
+         </p>
+         <p>
+          El &aacute;guila harp&iacute;a (Harpia harpyja) es una de las aves rapaces m&aacute;s grandes y poderosas de los bosques tropicales americanos. Se reconoce por su cresta de plumas oscuras, que puede levantar cuando est&aacute; alerta, sus patas robustas y sus garras largas. En Panam&aacute; es un s&iacute;mbolo de la riqueza natural del pa&iacute;s y depende de grandes extensiones de bosque para encontrar alimento, refugio y lugares seguros para anidar.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Habita principalmente bosques tropicales h&uacute;medos de tierras bajas, donde utiliza el dosel y los &aacute;rboles emergentes. En Panam&aacute; se asocia con grandes zonas boscosas, especialmente en &aacute;reas como Dari&eacute;n y otros corredores forestales bien conservados.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Es carn&iacute;vora y caza desde el bosque. Entre sus presas se encuentran mam&iacute;feros arbor&iacute;colas, como perezosos y monos, adem&aacute;s de algunas aves y reptiles. Su presencia ayuda a mantener el equilibrio de las poblaciones de otras especies.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            Construye nidos grandes en &aacute;rboles muy altos y puede reutilizar el mismo sitio durante a&ntilde;os. Las parejas invierten mucho tiempo en la crianza, por lo que la p&eacute;rdida de un &aacute;rbol de anidaci&oacute;n puede tener consecuencias importantes.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La deforestaci&oacute;n, la fragmentaci&oacute;n del bosque y la persecuci&oacute;n humana afectan a esta especie. Proteger grandes &aacute;reas conectadas de bosque tambi&eacute;n protege a muchas otras formas de vida que comparten su h&aacute;bitat.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="mam&iacute;fero" data-search="mono aullador alouatta palliata">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Mono aullador" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mantelvr%C3%A5lapa%20%28Alouatta%20palliata%29-9548%20-%20Flickr%20-%20Ragnhild%20%26%20Neil%20Crawford.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         MAM&Iacute;FERO
+        </span>
+        <h3>
+         Mono aullador
+        </h3>
+        <p>
+         <i>
+          Alouatta palliata
+         </i>
+        </p>
+        <p>
+         Primate arbor&iacute;cola conocido por sus vocalizaciones potentes. Vive en grupos y se alimenta principalmente de hojas y frutos.
+        </p>
+        <button aria-controls="detalle-mono-aullador" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-mono-aullador">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Mono aullador" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mantelvr%C3%A5lapa%20%28Alouatta%20palliata%29-9548%20-%20Flickr%20-%20Ragnhild%20%26%20Neil%20Crawford.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; MAM&Iacute;FERO
+         </p>
+         <h4>
+          Mono aullador
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Alouatta palliata
+          </i>
+         </p>
+         <p>
+          El mono aullador de manto (Alouatta palliata) es un primate de cuerpo robusto y cola prensil que utiliza como apoyo para desplazarse por las ramas. Su rasgo m&aacute;s conocido es su potente vocalizaci&oacute;n, que puede escucharse a gran distancia y sirve para comunicarse con otros grupos y anunciar su presencia en el territorio.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Vive en bosques tropicales h&uacute;medos, bosques de galer&iacute;a y &aacute;reas arboladas que conserven conexi&oacute;n entre las copas de los &aacute;rboles. Pasa la mayor parte del tiempo en el dosel, aunque puede utilizar distintos niveles del bosque para alimentarse y descansar.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Su dieta se basa principalmente en hojas, complementadas con frutos, flores y brotes. Como las hojas son dif&iacute;ciles de digerir, alterna periodos de alimentaci&oacute;n con largos momentos de descanso. Se desplaza en grupos y mantiene relaciones sociales entre sus integrantes.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            Los sonidos graves que produce pueden funcionar como una forma de comunicaci&oacute;n territorial: ayudan a que grupos vecinos sepan d&oacute;nde se encuentran sin tener que acercarse constantemente.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La tala y fragmentaci&oacute;n de los bosques reducen las rutas que necesita para moverse y encontrar alimento. Mantener corredores de vegetaci&oacute;n entre fragmentos de bosque facilita su desplazamiento y el de otras especies arbor&iacute;colas.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="mam&iacute;fero" data-search="tapir centroamericano tapirus bairdii">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Tapir centroamericano" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Baird%27s%20tapir%20%2892094%29.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         MAM&Iacute;FERO
+        </span>
+        <h3>
+         Tapir centroamericano
+        </h3>
+        <p>
+         <i>
+          Tapirus bairdii
+         </i>
+        </p>
+        <p>
+         El mayor mam&iacute;fero terrestre nativo de Centroam&eacute;rica. Dispersa semillas y contribuye a la regeneraci&oacute;n del bosque.
+        </p>
+        <button aria-controls="detalle-tapir-centroamericano" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-tapir-centroamericano">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Tapir centroamericano" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Baird%27s%20tapir%20%2892094%29.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; MAM&Iacute;FERO
+         </p>
+         <h4>
+          Tapir centroamericano
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Tapirus bairdii
+          </i>
+         </p>
+         <p>
+          El tapir centroamericano o danta (Tapirus bairdii) es el mam&iacute;fero terrestre nativo de mayor tama&ntilde;o de Centroam&eacute;rica. Tiene un cuerpo robusto, patas cortas y una peque&ntilde;a trompa flexible formada por la uni&oacute;n de la nariz y el labio superior. Aunque su aspecto recuerda al de otros animales, pertenece a un grupo evolutivo propio relacionado con los caballos y los rinocerontes.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Utiliza bosques tropicales h&uacute;medos, bosques de monta&ntilde;a, humedales y zonas cercanas a quebradas o r&iacute;os. Necesita cobertura vegetal para refugiarse y agua para refrescarse. Es buen nadador y puede desplazarse por terrenos densos siguiendo senderos entre la vegetaci&oacute;n.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Es herb&iacute;voro: consume hojas, frutos, brotes, flores y otras partes de plantas. Al comer frutos y desplazarse por el bosque, puede transportar semillas y depositarlas lejos de la planta original, contribuyendo a la regeneraci&oacute;n de la vegetaci&oacute;n.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            A pesar de su tama&ntilde;o, suele ser discreto y puede pasar inadvertido entre la vegetaci&oacute;n. Tiene un olfato y un o&iacute;do importantes para localizar alimento y detectar posibles peligros.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La p&eacute;rdida y fragmentaci&oacute;n del bosque, la cacer&iacute;a y los conflictos con actividades humanas son amenazas relevantes. La protecci&oacute;n de fuentes de agua y de corredores de bosque ayuda a mantener h&aacute;bitats adecuados para la danta.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="reptil" data-search="iguana verde iguana iguana">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Iguana verde" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Iguana%20iguana.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         REPTIL
+        </span>
+        <h3>
+         Iguana verde
+        </h3>
+        <p>
+         <i>
+          Iguana iguana
+         </i>
+        </p>
+        <p>
+         Reptil arbor&iacute;cola que suele tomar el sol en ramas cercanas a r&iacute;os y otros cuerpos de agua.
+        </p>
+        <button aria-controls="detalle-iguana-verde" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-iguana-verde">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Iguana verde" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Iguana%20iguana.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; REPTIL
+         </p>
+         <h4>
+          Iguana verde
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Iguana iguana
+          </i>
+         </p>
+         <p>
+          La iguana verde (Iguana iguana) es un reptil grande y arbor&iacute;cola que puede pasar muchas horas sobre ramas expuestas al sol. Su cuerpo tiene una cresta de espinas a lo largo del dorso, una papada bajo la garganta y una cola larga que utiliza para mantener el equilibrio y defenderse cuando es necesario.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Se encuentra en bosques abiertos, bordes de bosque, riberas, manglares y zonas arboladas pr&oacute;ximas al agua. Es una excelente trepadora y tambi&eacute;n puede nadar, por lo que los &aacute;rboles cercanos a r&iacute;os y lagunas le ofrecen refugio y rutas de escape.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Los adultos se alimentan principalmente de hojas, flores y frutos. Como es un animal ectotermo, depende del calor del ambiente para regular su temperatura corporal; por eso es com&uacute;n observarla tomando el sol antes de mantenerse activa y alimentarse.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            La iguana puede comunicarse mediante movimientos de cabeza y cambios en la postura corporal. Las hembras depositan sus huevos en nidos excavados en el suelo, y las cr&iacute;as deben valerse por s&iacute; mismas al salir.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La modificaci&oacute;n de las riberas y la captura de ejemplares silvestres pueden afectar a sus poblaciones. Respetar los animales en libertad y conservar la vegetaci&oacute;n junto a r&iacute;os y humedales es fundamental.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="anfibio" data-search="rana de ojos rojos agalychnis callidryas">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Rana de ojos rojos" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Agalychnis%20callidryas.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         ANFIBIO
+        </span>
+        <h3>
+         Rana de ojos rojos
+        </h3>
+        <p>
+         <i>
+          Agalychnis callidryas
+         </i>
+        </p>
+        <p>
+         Rana arbor&iacute;cola nocturna reconocible por sus ojos rojos y colores llamativos. Depende de ambientes h&uacute;medos y vegetaci&oacute;n.
+        </p>
+        <button aria-controls="detalle-rana-de-ojos-rojos" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-rana-de-ojos-rojos">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Rana de ojos rojos" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Agalychnis%20callidryas.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; ANFIBIO
+         </p>
+         <h4>
+          Rana de ojos rojos
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Agalychnis callidryas
+          </i>
+         </p>
+         <p>
+          La rana de ojos rojos (Agalychnis callidryas) es un anfibio arbor&iacute;cola famoso por sus ojos rojos, su cuerpo verde y los tonos llamativos de sus costados y patas. Aunque sus colores destacan en fotograf&iacute;as, durante el d&iacute;a suele descansar inm&oacute;vil sobre hojas, con las patas recogidas y los ojos parcialmente cubiertos.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Habita bosques tropicales h&uacute;medos de tierras bajas, generalmente cerca de charcas, lagunas temporales y otros cuerpos de agua donde puede reproducirse. Sus discos adhesivos en los dedos le permiten sujetarse a hojas y ramas y moverse por la vegetaci&oacute;n.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Es principalmente insect&iacute;vora y captura peque&ntilde;os invertebrados durante la noche. Su actividad nocturna coincide con el momento en que muchos insectos est&aacute;n activos, lo que le permite buscar alimento entre las hojas y ramas.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            Durante la &eacute;poca lluviosa, los machos llaman desde la vegetaci&oacute;n pr&oacute;xima al agua. Los huevos suelen quedar adheridos a hojas que cuelgan sobre una charca; cuando eclosionan, los renacuajos caen al agua y contin&uacute;an all&iacute; su desarrollo.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La alteraci&oacute;n de los humedales, la contaminaci&oacute;n del agua y la p&eacute;rdida de bosque pueden afectar sus refugios y lugares de reproducci&oacute;n. La conservaci&oacute;n debe incluir tanto la vegetaci&oacute;n como los peque&ntilde;os cuerpos de agua.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="anfibio" data-search="rana arlequ&iacute;n limosa atelopus limosus">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Rana arlequ&iacute;n limosa" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Atelopus%20limosus%20female%2002.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         ANFIBIO
+        </span>
+        <h3>
+         Rana arlequ&iacute;n limosa
+        </h3>
+        <p>
+         <i>
+          Atelopus limosus
+         </i>
+        </p>
+        <p>
+         Anfibio nativo de Panam&aacute; asociado a quebradas de corriente r&aacute;pida. Es importante para estudiar la conservaci&oacute;n de anfibios.
+        </p>
+        <button aria-controls="detalle-rana-arlequin-limosa" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-rana-arlequin-limosa">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Rana arlequ&iacute;n limosa" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Atelopus%20limosus%20female%2002.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; ANFIBIO
+         </p>
+         <h4>
+          Rana arlequ&iacute;n limosa
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Atelopus limosus
+          </i>
+         </p>
+         <p>
+          La rana arlequ&iacute;n limosa (Atelopus limosus) es un anfibio nativo y end&eacute;mico de Panam&aacute;, es decir, su distribuci&oacute;n natural est&aacute; restringida a este pa&iacute;s. Es una rana peque&ntilde;a, de cuerpo esbelto y colores que pueden variar entre tonos oscuros, verdes y oliv&aacute;ceos. Su aspecto puede ayudarle a confundirse con las rocas y el sustrato de las quebradas donde vive.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Se conoce de zonas bajas de la vertiente caribe&ntilde;a del centro de Panam&aacute; y est&aacute; asociada con bosques h&uacute;medos y quebradas de agua corriente. Suele encontrarse entre rocas y restos vegetales en arroyos de bosques, donde la humedad y la calidad del agua son esenciales.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Como otros anfibios peque&ntilde;os, captura peque&ntilde;os invertebrados. Su actividad diurna facilita observarla sobre rocas y cerca de los cursos de agua, aunque su coloraci&oacute;n puede hacer que pase desapercibida.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            Fue descrita cient&iacute;ficamente a partir de ejemplares encontrados cerca de una quebrada de la provincia de Panam&aacute;. Su distribuci&oacute;n limitada hace que conocer y proteger los sitios donde vive sea especialmente importante.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            Las enfermedades que afectan a los anfibios, la alteraci&oacute;n de quebradas, la contaminaci&oacute;n y la p&eacute;rdida del bosque representan riesgos para esta especie. Proteger los cursos de agua y el bosque que los rodea contribuye a conservar su h&aacute;bitat.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="card species-card" data-category="mam&iacute;fero" data-search="mono tit&iacute; saguinus geoffroyi">
+       <div class="card-image">
+        <img alt="Fotograf&iacute;a de Mono tit&iacute;" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Saguinus%20geoffroyi%20%287093848195%29.jpg"/>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         MAM&Iacute;FERO
+        </span>
+        <h3>
+         Mono tit&iacute;
+        </h3>
+        <p>
+         <i>
+          Saguinus geoffroyi
+         </i>
+        </p>
+        <p>
+         Peque&ntilde;o primate que se desplaza entre ramas y utiliza distintos estratos del bosque para buscar alimento.
+        </p>
+        <button aria-controls="detalle-mono-titi" aria-expanded="false" class="link species-toggle" data-species-toggle="" type="button">
+         Conoce un poco m&aacute;s  &searrow;
+        </button>
+       </div>
+       <div class="species-detail" hidden="" id="detalle-mono-titi">
+        <div class="species-detail-photo">
+         <img alt="Fotograf&iacute;a de Mono tit&iacute;" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Saguinus%20geoffroyi%20%287093848195%29.jpg"/>
+        </div>
+        <div class="species-detail-copy">
+         <p class="eyebrow">
+          FICHA INFORMATIVA &middot; MAM&Iacute;FERO
+         </p>
+         <h4>
+          Mono tit&iacute;
+         </h4>
+         <p class="species-scientific">
+          <i>
+           Saguinus geoffroyi
+          </i>
+         </p>
+         <p>
+          El mono tit&iacute; de Geoffroy (Saguinus geoffroyi) es un primate peque&ntilde;o, &aacute;gil y diurno, reconocible por el contraste de colores de su pelaje y su rostro. Se desplaza con rapidez entre ramas y utiliza los niveles bajos y medios de la vegetaci&oacute;n para buscar alimento, descansar y mantenerse en contacto con los miembros de su grupo.
+         </p>
+         <div class="species-facts">
+          <div class="species-fact">
+           <strong>
+            D&oacute;nde habita
+           </strong>
+           <p>
+            Habita bosques tropicales h&uacute;medos y secos, bosques secundarios y &aacute;reas arboladas de Panam&aacute; y el noroeste de Colombia. Puede adaptarse a ambientes con vegetaci&oacute;n en regeneraci&oacute;n, pero necesita &aacute;rboles y matorrales conectados para moverse y encontrar recursos.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Alimentaci&oacute;n y comportamiento
+           </strong>
+           <p>
+            Es omn&iacute;voro: consume frutas, insectos, n&eacute;ctar, flores y exudados de plantas. Los insectos aportan prote&iacute;na y las frutas son una fuente importante de energ&iacute;a. Su b&uacute;squeda de alimento contribuye a procesos ecol&oacute;gicos como la dispersi&oacute;n de semillas.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Dato curioso
+           </strong>
+           <p>
+            Es un animal social y utiliza distintas se&ntilde;ales visuales, sonidos y contacto para comunicarse. Su actividad ocurre principalmente durante el d&iacute;a, cuando recorre el bosque en busca de peque&ntilde;os frutos e insectos.
+           </p>
+          </div>
+          <div class="species-fact">
+           <strong>
+            Conservaci&oacute;n
+           </strong>
+           <p>
+            La fragmentaci&oacute;n del bosque, la p&eacute;rdida de &aacute;rboles y el tr&aacute;fico ilegal de fauna pueden poner en riesgo a sus poblaciones. No se debe capturar ni alimentar a los animales silvestres; conservar los &aacute;rboles y corredores naturales es una ayuda directa.
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+     </div>
+     <div class="note">
+      Nota: este cat&aacute;logo es una selecci&oacute;n educativa de fauna paname&ntilde;a. No constituye un inventario de animales en cautiverio ni confirma que estas especies est&eacute;n presentes en una instalaci&oacute;n zool&oacute;gica determinada.
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Pie de página -->
+  <footer class="site-footer">
+   <div class="container footer-creators">
+    Creadores: Kevin Vasquez &middot; Melvin Mendoza &middot; Gabriel Garcia
+   </div>
+  </footer>
+ </body>
+</html>
+

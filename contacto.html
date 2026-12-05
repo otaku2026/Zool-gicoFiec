@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Formulario de contacto de demostraci&oacute;n del proyecto acad&eacute;mico Zool&oacute;gico FIEC." name="description"/>
+  <meta content="#173b31" name="theme-color"/>
+  <title>
+   Contacto | Zool&oacute;gico FIEC
+  </title>
+  <link href="assets/css/styles.css" rel="stylesheet"/>
+  <script defer="" src="assets/js/main.js">
+  </script>
+ </head>
+ <body>
+  <!-- Navegación principal -->
+  <header class="site-header">
+   <div class="container header-inner">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      ZF
+     </span>
+     <span>
+      Zool&oacute;gico FIEC
+      <small>
+       FAUNA &middot; EDUCACI&Oacute;N &middot; CONSERVACI&Oacute;N
+      </small>
+     </span>
+    </a>
+    <button aria-expanded="false" aria-label="Abrir men&uacute;" class="menu-toggle">
+     ☰
+    </button>
+    <nav aria-label="Navegaci&oacute;n principal" class="nav">
+     <a href="index.html">
+      Inicio
+     </a>
+     <a href="nosotros.html">
+      Nosotros
+     </a>
+     <a href="especies.html">
+      Especies
+     </a>
+     <a href="experiencias.html">
+      Experiencias
+     </a>
+     <a class="nav-button" href="contacto.html">
+      Contacto &nearrow;
+     </a>
+    </nav>
+   </div>
+  </header>
+  <!-- Contenido principal -->
+  <main>
+   <section class="page-hero">
+    <div class="container">
+     <p class="eyebrow gold">
+      ESTAMOS PARA ESCUCHARTE
+     </p>
+     <h1>
+      Hablemos de
+      <br/>
+      <em>
+       naturaleza.
+      </em>
+     </h1>
+     <p>
+      Cu&eacute;ntanos qu&eacute; te gustar&iacute;a conocer sobre la fauna paname&ntilde;a. Al continuar, podr&aacute;s revisar e imprimir un resumen de tu env&iacute;o.
+     </p>
+    </div>
+   </section>
+   <section class="section contact-background">
+    <div class="container form-wrap">
+     <div>
+      <p class="eyebrow">
+       CONTACTO
+      </p>
+      <h2>
+       Comparte tus
+       <br/>
+       <em>
+        preguntas.
+       </em>
+      </h2>
+      <div class="contact-promise">
+       <span>
+        01
+       </span>
+       <div>
+        <strong>
+         Completa tus datos
+        </strong>
+        <small>
+         Solo los campos necesarios para identificar tu consulta.
+        </small>
+       </div>
+      </div>
+      <div class="contact-promise">
+       <span>
+        02
+       </span>
+       <div>
+        <strong>
+         Revisa tu resumen
+        </strong>
+        <small>
+         Ver&aacute;s todos los datos antes de imprimir la confirmaci&oacute;n.
+        </small>
+       </div>
+      </div>
+      <div class="contact-details">
+       <h3>
+        Zool&oacute;gico FIEC
+       </h3>
+       <p>
+        <b>
+         Proyecto:
+        </b>
+        Desarrollo de Aplicaciones Web
+       </p>
+       <p>
+        <b>
+         Ubicaci&oacute;n de referencia:
+        </b>
+        Ciudad de Panam&aacute;, Panam&aacute;
+       </p>
+       <p>
+        <b>
+         Correo:
+        </b>
+        contacto@zoologicofiec.example
+       </p>
+      </div>
+     </div>
+     <!-- Formulario de contacto con validación HTML5 y JavaScript -->
+     <form action="confirmacion.html" class="form-card" id="contact-form" method="get">
+      <div class="form-heading">
+       <p class="eyebrow">
+        FORMULARIO DE CONTACTO
+       </p>
+       <h2>
+        Tu mensaje
+        <em>
+         comienza aqu&iacute;.
+        </em>
+       </h2>
+       <p class="small">
+        Los campos con * son obligatorios.
+       </p>
+      </div>
+      <div class="form-row">
+       <div class="field">
+        <label for="nombre">
+         Nombre completo *
+        </label>
+        <input autocomplete="name" id="nombre" maxlength="70" minlength="3" name="nombre" required="" type="text"/>
+       </div>
+       <div class="field">
+        <label for="correo">
+         Correo electr&oacute;nico *
+        </label>
+        <input autocomplete="email" id="correo" name="correo" required="" type="email"/>
+       </div>
+      </div>
+      <div class="field">
+       <label for="telefono">
+        Tel&eacute;fono (opcional)
+       </label>
+       <input autocomplete="tel" id="telefono" name="telefono" placeholder="+507 6000-0000" type="tel"/>
+      </div>
+      <div class="field">
+       <label for="motivo">
+        Motivo de contacto *
+       </label>
+       <select id="motivo" name="motivo" required="">
+        <option value="">
+         Selecciona una opci&oacute;n
+        </option>
+        <option>
+         Informaci&oacute;n sobre especies
+        </option>
+        <option>
+         Educaci&oacute;n ambiental
+        </option>
+        <option>
+         Comentarios sobre el sitio
+        </option>
+        <option>
+         Otro
+        </option>
+       </select>
+      </div>
+      <div class="field">
+       <label for="mensaje">
+        Mensaje *
+       </label>
+       <textarea id="mensaje" maxlength="700" minlength="10" name="mensaje" required=""></textarea>
+      </div>
+      <label class="consent-line">
+       <input name="acepta" required="" type="checkbox"/>
+       Confirmo que revis&eacute; los datos ingresados y deseo generar el resumen de esta consulta.
+      </label>
+      <button class="button" type="submit">
+       Ver resumen de env&iacute;o &nearrow;
+      </button>
+      <p aria-live="polite" class="form-message" id="form-message" role="status">
+      </p>
+     </form>
+    </div>
+   </section>
+  </main>
+  <!-- Pie de página -->
+  <footer class="site-footer">
+   <div class="container footer-creators">
+    Creadores: Kevin Vasquez &middot; Melvin Mendoza &middot; Gabriel Garcia
+   </div>
+  </footer>
+ </body>
+</html>
+
